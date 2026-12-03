@@ -48,3 +48,6 @@ def download_proxies():
 
 if __name__ == "__main__":
     download_proxies()
+
+# Community source
+https://raw.githubusercontent.com/zionaube512-sudo/live-vps-proxies/main/socks5.txt
